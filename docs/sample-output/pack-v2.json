@@ -1,0 +1,119 @@
+{
+  "pack_version": 1,
+  "tool_version": "0.1.0",
+  "project": "library-app",
+  "task": "Late fees for student members should be capped at half the normal maximum",
+  "manifest_sha256": "9a783a24ead622804146fc20bdec68c467f1a3837077f3d703acb7002f431201",
+  "prompt": {
+    "name": "implement-change",
+    "version": 2,
+    "sha256": "58b62b576b5d7bdedd271395e9ed9fca2b5bdf776c3e0e248c6d0ef16a4bf4e0",
+    "path": "prompts/implement-change.md"
+  },
+  "budget_tokens": 700,
+  "tokens_used": 568,
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "5ec2d2ad2f6bb1318692aa8e47d942b0ce55d90cbea9ea79705babfa09f70323",
+      "tokens": 66,
+      "score": 0.3547,
+      "reason": "pinned"
+    },
+    {
+      "path": "docs/fees.md",
+      "sha256": "f436b5cdbe2ad2394db2235ad434f524e1d6a02ab84c4f258d7ef36b0427c1cb",
+      "tokens": 63,
+      "score": 1.0,
+      "reason": "ranked"
+    },
+    {
+      "path": "src/fees.py",
+      "sha256": "23933b40a483b20b0a5e493dd249842e5262176e2875f0ecd646da7e76c413e0",
+      "tokens": 107,
+      "score": 0.8559,
+      "reason": "ranked"
+    },
+    {
+      "path": "tests/test_fees.py",
+      "sha256": "441bbbafa4d0f591813f012c342904c3f854c1bfa0d2bc0cbc6116b2f35d4651",
+      "tokens": 183,
+      "score": 0.7541,
+      "reason": "ranked"
+    },
+    {
+      "path": "src/members.py",
+      "sha256": "5141d07b37ea5ee4f24918b30831396bbae5886d46edff721e42da5cf16702a3",
+      "tokens": 71,
+      "score": 0.4393,
+      "reason": "ranked"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "a4c7e2a160d27b0ca5575aac65f1cb952042eafd1064c900f97dbd6145cf5dca",
+      "tokens": 32,
+      "score": 0.34,
+      "reason": "ranked"
+    },
+    {
+      "path": "docs/architecture.md",
+      "sha256": "94bcc963c128431fe31884c64497c15b23ef9042d4e3d41745116d78635dbae0",
+      "tokens": 46,
+      "score": 0.1022,
+      "reason": "ranked"
+    }
+  ],
+  "excluded": [
+    {
+      "path": "docs/fees-copy.md",
+      "reason": "near duplicate of docs/fees.md (0.906)"
+    },
+    {
+      "path": "src/notifications.py",
+      "reason": "below min_relevance (relevance 0.0876 < 0.1)"
+    },
+    {
+      "path": "src/loans.py",
+      "reason": "below min_relevance (relevance 0.0772 < 0.1)"
+    },
+    {
+      "path": "src/search.py",
+      "reason": "below min_relevance (relevance 0.0 < 0.1)"
+    },
+    {
+      "path": "src/textutils.py",
+      "reason": "below min_relevance (relevance 0.0 < 0.1)"
+    },
+    {
+      "path": "src/books.py",
+      "reason": "below min_relevance (relevance 0.0 < 0.1)"
+    },
+    {
+      "path": "tests/test_search.py",
+      "reason": "below min_relevance (relevance 0.0 < 0.1)"
+    },
+    {
+      "path": "tests/test_loans.py",
+      "reason": "below min_relevance (relevance 0.0 < 0.1)"
+    },
+    {
+      "path": "vendor/textutils.py",
+      "reason": "below min_relevance (relevance 0.0 < 0.1)"
+    }
+  ],
+  "duplicates": [
+    {
+      "a": "docs/fees-copy.md",
+      "b": "docs/fees.md",
+      "kind": "near",
+      "similarity": 0.906
+    },
+    {
+      "a": "src/textutils.py",
+      "b": "vendor/textutils.py",
+      "kind": "exact",
+      "similarity": 1.0
+    }
+  ],
+  "id": "6301099495c5e17281aca17d00ce6abc54bec4acadfd951434d78aa8f674561e"
+}

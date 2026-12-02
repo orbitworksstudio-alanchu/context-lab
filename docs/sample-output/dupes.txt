@@ -1,0 +1,3 @@
+near  0.906  docs/fees-copy.md  ~  docs/fees.md
+exact 1.000  src/textutils.py  ~  vendor/textutils.py
+2 duplicate pair(s)

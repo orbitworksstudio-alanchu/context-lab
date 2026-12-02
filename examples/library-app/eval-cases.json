@@ -1,0 +1,11 @@
+{
+  "manifest": "context.json",
+  "cases": [
+    {"id": "E-1", "task": "Late fees for student members should be capped at half the normal maximum", "relevant": ["src/fees.py", "tests/test_fees.py", "docs/fees.md"]},
+    {"id": "E-2", "task": "Allow renewing a loan once, extending the due date by another loan period", "relevant": ["src/loans.py", "tests/test_loans.py"]},
+    {"id": "E-3", "task": "Search should also match books by ISBN", "relevant": ["src/search.py", "tests/test_search.py", "src/books.py"]},
+    {"id": "E-4", "task": "Overdue reminder messages should include the late fee owed", "relevant": ["src/notifications.py", "src/fees.py", "src/loans.py"]},
+    {"id": "E-5", "task": "Staff members get a higher loan limit and no late fees", "relevant": ["src/members.py", "src/fees.py", "tests/test_fees.py"]},
+    {"id": "E-6", "task": "Normalize text so that search ignores punctuation", "relevant": ["src/textutils.py", "src/search.py", "tests/test_search.py"]}
+  ]
+}

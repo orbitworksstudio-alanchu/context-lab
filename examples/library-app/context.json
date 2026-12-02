@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "name": "library-app",
+  "root": ".",
+  "include": ["src/**", "tests/**", "docs/**", "vendor/**", "CHANGELOG.md"],
+  "exclude": ["prompts/**"],
+  "pinned": ["README.md"],
+  "weights": [
+    {"pattern": "src/**", "weight": 0.15},
+    {"pattern": "tests/**", "weight": 0.1},
+    {"pattern": "vendor/**", "weight": -0.3},
+    {"pattern": "CHANGELOG.md", "weight": -0.2}
+  ],
+  "budget_tokens": 700,
+  "max_file_tokens": 2000,
+  "min_relevance": 0.1,
+  "near_duplicate_threshold": 0.8,
+  "prompt": "prompts/implement-change.md"
+}

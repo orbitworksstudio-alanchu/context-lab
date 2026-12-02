@@ -1,0 +1,505 @@
+{
+  "manifest": "library-app",
+  "budget_tokens": 700,
+  "strategies": {
+    "manifest": {
+      "mean": {
+        "precision": 0.505,
+        "recall": 1.0,
+        "f1": 0.668,
+        "budget_use": 0.879,
+        "duplicate_tokens": 0
+      },
+      "cases": [
+        {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.667,
+          "budget_use": 0.811,
+          "duplicate_tokens": 0,
+          "id": "E-1",
+          "selected": [
+            "README.md",
+            "docs/fees.md",
+            "src/fees.py",
+            "tests/test_fees.py",
+            "src/members.py",
+            "CHANGELOG.md",
+            "docs/architecture.md"
+          ],
+          "missed": []
+        },
+        {
+          "precision": 0.4,
+          "recall": 1.0,
+          "f1": 0.571,
+          "budget_use": 0.994,
+          "duplicate_tokens": 0,
+          "id": "E-2",
+          "selected": [
+            "README.md",
+            "src/loans.py",
+            "tests/test_loans.py",
+            "src/notifications.py",
+            "tests/test_fees.py",
+            "docs/fees.md"
+          ],
+          "missed": []
+        },
+        {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.667,
+          "budget_use": 0.966,
+          "duplicate_tokens": 0,
+          "id": "E-3",
+          "selected": [
+            "README.md",
+            "src/books.py",
+            "tests/test_search.py",
+            "src/search.py",
+            "src/textutils.py",
+            "tests/test_loans.py",
+            "src/notifications.py"
+          ],
+          "missed": []
+        },
+        {
+          "precision": 0.6,
+          "recall": 1.0,
+          "f1": 0.75,
+          "budget_use": 0.956,
+          "duplicate_tokens": 0,
+          "id": "E-4",
+          "selected": [
+            "README.md",
+            "src/notifications.py",
+            "src/fees.py",
+            "docs/fees.md",
+            "tests/test_fees.py",
+            "src/loans.py"
+          ],
+          "missed": []
+        },
+        {
+          "precision": 0.429,
+          "recall": 1.0,
+          "f1": 0.6,
+          "budget_use": 0.993,
+          "duplicate_tokens": 0,
+          "id": "E-5",
+          "selected": [
+            "README.md",
+            "src/members.py",
+            "tests/test_fees.py",
+            "docs/fees.md",
+            "src/fees.py",
+            "docs/architecture.md",
+            "src/books.py",
+            "CHANGELOG.md"
+          ],
+          "missed": []
+        },
+        {
+          "precision": 0.6,
+          "recall": 1.0,
+          "f1": 0.75,
+          "budget_use": 0.553,
+          "duplicate_tokens": 0,
+          "id": "E-6",
+          "selected": [
+            "README.md",
+            "src/search.py",
+            "src/textutils.py",
+            "tests/test_search.py",
+            "docs/architecture.md",
+            "CHANGELOG.md"
+          ],
+          "missed": []
+        }
+      ]
+    },
+    "bm25-no-weights-no-dedupe": {
+      "mean": {
+        "precision": 0.412,
+        "recall": 0.945,
+        "f1": 0.573,
+        "budget_use": 0.909,
+        "duplicate_tokens": 383
+      },
+      "cases": [
+        {
+          "precision": 0.429,
+          "recall": 1.0,
+          "f1": 0.6,
+          "budget_use": 0.907,
+          "duplicate_tokens": 63,
+          "id": "E-1",
+          "selected": [
+            "README.md",
+            "docs/fees.md",
+            "docs/fees-copy.md",
+            "src/fees.py",
+            "tests/test_fees.py",
+            "CHANGELOG.md",
+            "src/members.py",
+            "docs/architecture.md"
+          ],
+          "missed": []
+        },
+        {
+          "precision": 0.4,
+          "recall": 1.0,
+          "f1": 0.571,
+          "budget_use": 0.994,
+          "duplicate_tokens": 0,
+          "id": "E-2",
+          "selected": [
+            "README.md",
+            "tests/test_loans.py",
+            "src/loans.py",
+            "src/notifications.py",
+            "tests/test_fees.py",
+            "docs/fees.md"
+          ],
+          "missed": []
+        },
+        {
+          "precision": 0.429,
+          "recall": 1.0,
+          "f1": 0.6,
+          "budget_use": 0.999,
+          "duplicate_tokens": 97,
+          "id": "E-3",
+          "selected": [
+            "README.md",
+            "tests/test_search.py",
+            "src/books.py",
+            "src/search.py",
+            "CHANGELOG.md",
+            "tests/test_loans.py",
+            "src/textutils.py",
+            "vendor/textutils.py"
+          ],
+          "missed": []
+        },
+        {
+          "precision": 0.286,
+          "recall": 0.667,
+          "f1": 0.4,
+          "budget_use": 0.957,
+          "duplicate_tokens": 63,
+          "id": "E-4",
+          "selected": [
+            "README.md",
+            "src/notifications.py",
+            "src/fees.py",
+            "docs/fees.md",
+            "docs/fees-copy.md",
+            "tests/test_fees.py",
+            "CHANGELOG.md",
+            "docs/architecture.md"
+          ],
+          "missed": [
+            "src/loans.py"
+          ]
+        },
+        {
+          "precision": 0.429,
+          "recall": 1.0,
+          "f1": 0.6,
+          "budget_use": 0.907,
+          "duplicate_tokens": 63,
+          "id": "E-5",
+          "selected": [
+            "README.md",
+            "src/members.py",
+            "docs/fees.md",
+            "docs/fees-copy.md",
+            "tests/test_fees.py",
+            "CHANGELOG.md",
+            "src/fees.py",
+            "docs/architecture.md"
+          ],
+          "missed": []
+        },
+        {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.667,
+          "budget_use": 0.691,
+          "duplicate_tokens": 97,
+          "id": "E-6",
+          "selected": [
+            "README.md",
+            "src/search.py",
+            "src/textutils.py",
+            "vendor/textutils.py",
+            "docs/architecture.md",
+            "tests/test_search.py",
+            "CHANGELOG.md"
+          ],
+          "missed": []
+        }
+      ]
+    },
+    "path-names-only": {
+      "mean": {
+        "precision": 0.747,
+        "recall": 0.778,
+        "f1": 0.748,
+        "budget_use": 0.569,
+        "duplicate_tokens": 0
+      },
+      "cases": [
+        {
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1": 0.857,
+          "budget_use": 0.7,
+          "duplicate_tokens": 0,
+          "id": "E-1",
+          "selected": [
+            "README.md",
+            "src/members.py",
+            "src/fees.py",
+            "tests/test_fees.py",
+            "docs/fees.md"
+          ],
+          "missed": []
+        },
+        {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "budget_use": 0.491,
+          "duplicate_tokens": 0,
+          "id": "E-2",
+          "selected": [
+            "README.md",
+            "src/loans.py",
+            "tests/test_loans.py"
+          ],
+          "missed": []
+        },
+        {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "budget_use": 0.484,
+          "duplicate_tokens": 0,
+          "id": "E-3",
+          "selected": [
+            "README.md",
+            "src/books.py",
+            "src/search.py",
+            "tests/test_search.py"
+          ],
+          "missed": []
+        },
+        {
+          "precision": 0.333,
+          "recall": 0.333,
+          "f1": 0.333,
+          "budget_use": 0.599,
+          "duplicate_tokens": 0,
+          "id": "E-4",
+          "selected": [
+            "README.md",
+            "src/fees.py",
+            "tests/test_fees.py",
+            "docs/fees.md"
+          ],
+          "missed": [
+            "src/loans.py",
+            "src/notifications.py"
+          ]
+        },
+        {
+          "precision": 0.4,
+          "recall": 0.667,
+          "f1": 0.5,
+          "budget_use": 0.836,
+          "duplicate_tokens": 0,
+          "id": "E-5",
+          "selected": [
+            "README.md",
+            "src/members.py",
+            "src/loans.py",
+            "tests/test_loans.py",
+            "src/fees.py",
+            "docs/fees.md"
+          ],
+          "missed": [
+            "tests/test_fees.py"
+          ]
+        },
+        {
+          "precision": 1.0,
+          "recall": 0.667,
+          "f1": 0.8,
+          "budget_use": 0.303,
+          "duplicate_tokens": 0,
+          "id": "E-6",
+          "selected": [
+            "README.md",
+            "src/search.py",
+            "tests/test_search.py"
+          ],
+          "missed": [
+            "src/textutils.py"
+          ]
+        }
+      ]
+    },
+    "baseline-path-order": {
+      "mean": {
+        "precision": 0.167,
+        "recall": 0.417,
+        "f1": 0.237,
+        "budget_use": 0.931,
+        "duplicate_tokens": 378
+      },
+      "cases": [
+        {
+          "precision": 0.286,
+          "recall": 0.667,
+          "f1": 0.4,
+          "budget_use": 0.931,
+          "duplicate_tokens": 63,
+          "id": "E-1",
+          "selected": [
+            "README.md",
+            "CHANGELOG.md",
+            "docs/architecture.md",
+            "docs/fees-copy.md",
+            "docs/fees.md",
+            "src/books.py",
+            "src/fees.py",
+            "src/loans.py"
+          ],
+          "missed": [
+            "tests/test_fees.py"
+          ]
+        },
+        {
+          "precision": 0.143,
+          "recall": 0.5,
+          "f1": 0.222,
+          "budget_use": 0.931,
+          "duplicate_tokens": 63,
+          "id": "E-2",
+          "selected": [
+            "README.md",
+            "CHANGELOG.md",
+            "docs/architecture.md",
+            "docs/fees-copy.md",
+            "docs/fees.md",
+            "src/books.py",
+            "src/fees.py",
+            "src/loans.py"
+          ],
+          "missed": [
+            "tests/test_loans.py"
+          ]
+        },
+        {
+          "precision": 0.143,
+          "recall": 0.333,
+          "f1": 0.2,
+          "budget_use": 0.931,
+          "duplicate_tokens": 63,
+          "id": "E-3",
+          "selected": [
+            "README.md",
+            "CHANGELOG.md",
+            "docs/architecture.md",
+            "docs/fees-copy.md",
+            "docs/fees.md",
+            "src/books.py",
+            "src/fees.py",
+            "src/loans.py"
+          ],
+          "missed": [
+            "src/search.py",
+            "tests/test_search.py"
+          ]
+        },
+        {
+          "precision": 0.286,
+          "recall": 0.667,
+          "f1": 0.4,
+          "budget_use": 0.931,
+          "duplicate_tokens": 63,
+          "id": "E-4",
+          "selected": [
+            "README.md",
+            "CHANGELOG.md",
+            "docs/architecture.md",
+            "docs/fees-copy.md",
+            "docs/fees.md",
+            "src/books.py",
+            "src/fees.py",
+            "src/loans.py"
+          ],
+          "missed": [
+            "src/notifications.py"
+          ]
+        },
+        {
+          "precision": 0.143,
+          "recall": 0.333,
+          "f1": 0.2,
+          "budget_use": 0.931,
+          "duplicate_tokens": 63,
+          "id": "E-5",
+          "selected": [
+            "README.md",
+            "CHANGELOG.md",
+            "docs/architecture.md",
+            "docs/fees-copy.md",
+            "docs/fees.md",
+            "src/books.py",
+            "src/fees.py",
+            "src/loans.py"
+          ],
+          "missed": [
+            "src/members.py",
+            "tests/test_fees.py"
+          ]
+        },
+        {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "budget_use": 0.931,
+          "duplicate_tokens": 63,
+          "id": "E-6",
+          "selected": [
+            "README.md",
+            "CHANGELOG.md",
+            "docs/architecture.md",
+            "docs/fees-copy.md",
+            "docs/fees.md",
+            "src/books.py",
+            "src/fees.py",
+            "src/loans.py"
+          ],
+          "missed": [
+            "src/search.py",
+            "src/textutils.py",
+            "tests/test_search.py"
+          ]
+        }
+      ]
+    }
+  },
+  "cases": [
+    "E-1",
+    "E-2",
+    "E-3",
+    "E-4",
+    "E-5",
+    "E-6"
+  ]
+}

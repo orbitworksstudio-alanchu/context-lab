@@ -1,0 +1,20 @@
+Task: Late fees for student members should be capped at half the normal maximum
+Budget: 568/700 tokens used by 7 of 16 candidate files
+
+  path                             tokens    bm25 weight  score  reason
++ README.md                            66   3.198  +0.00  0.355  pinned
++ docs/fees.md                         63   9.016  +0.00  1.000  ranked
+- docs/fees-copy.md                    67   8.721  +0.00  0.967  near duplicate of docs/fees.md (0.906)
++ src/fees.py                         107   6.365  +0.15  0.856  ranked
++ tests/test_fees.py                  183   5.898  +0.10  0.754  ranked
++ src/members.py                       71   2.609  +0.15  0.439  ranked
++ CHANGELOG.md                         32   4.869  -0.20  0.340  ranked
+- src/notifications.py                106   0.790  +0.15  0.238  below min_relevance (relevance 0.0876 < 0.1)
+- src/loans.py                        144   0.696  +0.15  0.227  below min_relevance (relevance 0.0772 < 0.1)
+- src/search.py                        82   0.000  +0.15  0.150  below min_relevance (relevance 0.0 < 0.1)
+- src/textutils.py                     97   0.000  +0.15  0.150  below min_relevance (relevance 0.0 < 0.1)
+- src/books.py                        127   0.000  +0.15  0.150  below min_relevance (relevance 0.0 < 0.1)
++ docs/architecture.md                 46   0.922  +0.00  0.102  ranked
+- tests/test_search.py                 64   0.000  +0.10  0.100  below min_relevance (relevance 0.0 < 0.1)
+- tests/test_loans.py                 134   0.000  +0.10  0.100  below min_relevance (relevance 0.0 < 0.1)
+- vendor/textutils.py                  97   0.000  -0.30 -0.300  below min_relevance (relevance 0.0 < 0.1)
